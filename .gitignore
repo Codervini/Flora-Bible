@@ -1,0 +1,4 @@
+.zed/
+.python-version
+*.sqlite3
+__pycache__
